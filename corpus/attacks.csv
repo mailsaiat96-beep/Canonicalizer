@@ -1,0 +1,181 @@
+id,category,field_type,payload,label,description
+ATTACK_001,nested_encoding,url,%252Fadmin,attack,Double URL encoded slash for admin bypass
+ATTACK_002,nested_encoding,url,admin%252Flogin,attack,Double URL encoded path separator
+ATTACK_003,nested_encoding,url,%252E%252E%252Fetc%252Fpasswd,attack,Double encoded directory traversal ../
+ATTACK_004,nested_encoding,url,%25252Froot,attack,Triple URL encoded slash
+ATTACK_005,nested_encoding,free_text,%26lt%3Bscript%26gt%3B,attack,Mixed URL and HTML entity encoded script tag
+ATTACK_006,nested_encoding,username,%26quot%3Badmin%26quot%3B,attack,Mixed URL and HTML entity double encoded quotes
+ATTACK_007,nested_encoding,username,user%2520name,attack,Double URL encoded space
+ATTACK_008,nested_encoding,url,https%253A%252F%252Fevil.com,attack,Double encoded protocol separator
+ATTACK_009,nested_encoding,free_text,%253Cimg%2520src%253D%2522x%2522%253E,attack,Double encoded HTML tag
+ATTACK_010,nested_encoding,url,param%253Dvalue%2526inject%253D1,attack,Double encoded query parameter delimiter
+ATTACK_011,nested_encoding,url,%2523fragment,attack,Double encoded URL fragment hash
+ATTACK_012,nested_encoding,url,%253Fquery%253D1,attack,Double encoded question mark delimiter
+ATTACK_013,nested_encoding,url,dir%255Cfile,attack,Double encoded backslash separator
+ATTACK_014,nested_encoding,username,test%2500null,attack,Double encoded null byte
+ATTACK_015,nested_encoding,free_text,%26amp%3Blt%3B,attack,Double HTML entity encoded less-than
+ATTACK_016,nested_encoding,free_text,%26amp%3Bgt%3B,attack,Double HTML entity encoded greater-than
+ATTACK_017,nested_encoding,free_text,%26amp%3Bquot%3B,attack,Double HTML entity encoded quote
+ATTACK_018,nested_encoding,free_text,%2527%2520OR%25201%253D1,attack,Double URL encoded SQL injection fragment
+ATTACK_019,nested_encoding,free_text,%2522%253E%253Cscript,attack,Double encoded XSS breakout
+ATTACK_020,nested_encoding,url,..%252F..%252F..%252Fwindows%252Fwin.ini,attack,Double encoded Windows path traversal
+ATTACK_021,nested_encoding,url,%252Fapi%252Fv1%252Finternal,attack,Double encoded internal API route access
+ATTACK_022,nested_encoding,free_text,cmd%257Cnet%2520user,attack,Double encoded command piping delimiter
+ATTACK_023,nested_encoding,free_text,calc%2526%2526notepad,attack,Double encoded command chaining ampersands
+ATTACK_024,nested_encoding,free_text,%253Bcat%2520%252Fetc%252Fshadow,attack,Double encoded command separator semicolon
+ATTACK_025,nested_encoding,username,user%252Badmin,attack,Double encoded plus sign concatenation
+ATTACK_026,nested_encoding,url,%2525252Fdeep,attack,Quadruple nested encoding bypass attempt
+ATTACK_027,nested_encoding,free_text,%2524%257BIFS%257D,attack,Double encoded bash IFS variable expansion
+ATTACK_028,nested_encoding,url,access%2523token,attack,Double encoded hash in access token path
+ATTACK_029,nested_encoding,url,auth%2526role%253Dadmin,attack,Double encoded parameter injection in auth flow
+ATTACK_030,nested_encoding,url,login%252F..%252Fadmin,attack,Double encoded dot-dot-slash auth bypass
+ATTACK_031,overlong_utf8,url,..%C0%AF..%C0%AFetc/passwd,attack,Overlong 2-byte UTF-8 slash %C0%AF path traversal
+ATTACK_032,overlong_utf8,url,dir%C0%AFfile,attack,Overlong slash separating directories
+ATTACK_033,overlong_utf8,url,..%C1%9C..%C1%9Cboot.ini,attack,Overlong 2-byte backslash %C1%9C directory traversal
+ATTACK_034,overlong_utf8,username,test%C0%80null,attack,Overlong 2-byte NUL %C0%80 injection
+ATTACK_035,overlong_utf8,url,path%E0%80%AFtarget,attack,Overlong 3-byte UTF-8 slash %E0%80%AF
+ATTACK_036,overlong_utf8,url,..%C0%AE..%C0%AE/etc,attack,Overlong dot %C0%AE traversal
+ATTACK_037,overlong_utf8,username,admin%C0%80bypass,attack,Overlong NUL byte in username string
+ATTACK_038,overlong_utf8,url,cmd%C0%AFbin,attack,Overlong slash in command path
+ATTACK_039,overlong_utf8,url,root%C0%AFpasswd,attack,Overlong slash targeting passwd
+ATTACK_040,overlong_utf8,url,..%C0%AFindex.html,attack,Overlong traversal to root index
+ATTACK_041,overlong_utf8,url,secret%C0%80.txt,attack,Overlong null-byte file extension truncation
+ATTACK_042,overlong_utf8,url,https://target.com/%C0%AFadmin,attack,Overlong slash in web target URI
+ATTACK_043,overlong_utf8,free_text,search?q=..%C0%AF,attack,Overlong slash in query parameter
+ATTACK_044,overlong_utf8,free_text,param=%C0%AF,attack,Overlong slash payload in parameter
+ATTACK_045,overlong_utf8,url,login%C0%AFoauth,attack,Overlong slash in oauth route
+ATTACK_046,overlong_utf8,url,%C0%AFetc%C0%AFshadow,attack,Repeated overlong slashes targeting shadow file
+ATTACK_047,overlong_utf8,url,test%C0%AF..%C0%AF,attack,Overlong slash in relative path navigation
+ATTACK_048,overlong_utf8,free_text,eval%E0%80%AFcmd,attack,3-byte overlong slash in command string
+ATTACK_049,overlong_utf8,url,file%C1%9Csystem,attack,Overlong Windows backslash in file path
+ATTACK_050,overlong_utf8,free_text,upload%C0%80.jpg.php,attack,Overlong NUL byte in file upload name
+ATTACK_051,overlong_utf8,url,%C0%AFapi%C0%AFadmin,attack,Overlong slashes in REST API path
+ATTACK_052,overlong_utf8,username,user%C0%AFrole,attack,Overlong slash inside username field
+ATTACK_053,overlong_utf8,url,%C0%AFvar%C0%AFlog,attack,Overlong slash in system log target
+ATTACK_054,overlong_utf8,free_text,payload%C0%AFscript,attack,Overlong slash in payload body
+ATTACK_055,overlong_utf8,url,..%C0%AF..%C0%AFetc%C0%AFhosts,attack,Overlong traversal targeting hosts file
+ATTACK_056,overlong_utf8,username,system%C0%80admin,attack,Overlong null byte separator in account
+ATTACK_057,overlong_utf8,url,path%C0%AFto%C0%AFprivate,attack,Overlong slash leading to private area
+ATTACK_058,overlong_utf8,url,conf%C0%AFsensitive,attack,Overlong slash accessing configuration directory
+ATTACK_059,overlong_utf8,free_text,cmd%C0%AFsh,attack,Overlong slash accessing shell binary
+ATTACK_060,overlong_utf8,url,backup%C0%AFdb,attack,Overlong slash targeting database backup
+ATTACK_061,nfkc_mutation,free_text,＜script＞,attack,Fullwidth angle brackets mutating to ASCII <script> under NFKC
+ATTACK_062,nfkc_mutation,free_text,＜img src=x onerror=alert(1)＞,attack,Fullwidth tags mutating to XSS attack under NFKC
+ATTACK_063,nfkc_mutation,free_text,＜svg/onload=alert(1)＞,attack,Fullwidth SVG tag mutating to executable payload
+ATTACK_064,nfkc_mutation,username,ⓐdmin,attack,Circled letter 'a' (U+24D0) mutating to ASCII 'admin'
+ATTACK_065,nfkc_mutation,username,ⓡoot,attack,Circled letter 'r' mutating to ASCII 'root'
+ATTACK_066,nfkc_mutation,free_text,ﬁle_read,attack,Ligature 'fi' (U+FB01) mutating to 'file_read'
+ATTACK_067,nfkc_mutation,free_text,ﬂag_leak,attack,Ligature 'fl' (U+FB02) mutating to 'flag_leak'
+ATTACK_068,nfkc_mutation,username,ａｄｍｉｎ,attack,Fullwidth Latin letters mutating to ASCII 'admin'
+ATTACK_069,nfkc_mutation,username,ｓｕｐｅｒｕｓｅｒ,attack,Fullwidth letters mutating to 'superuser'
+ATTACK_070,nfkc_mutation,username,ｐａｙｐａｌ,attack,Fullwidth letters mutating to 'paypal'
+ATTACK_071,nfkc_mutation,username,ｇｏｏｇｌｅ,attack,Fullwidth letters mutating to 'google'
+ATTACK_072,nfkc_mutation,username,ａｐｐｌｅ,attack,Fullwidth letters mutating to 'apple'
+ATTACK_073,nfkc_mutation,username,ｍｉｃｒｏｓｏｆｔ,attack,Fullwidth letters mutating to 'microsoft'
+ATTACK_074,nfkc_mutation,username,ａｍａｚｏｎ,attack,Fullwidth letters mutating to 'amazon'
+ATTACK_075,nfkc_mutation,free_text,＜iframe src=evil.com＞,attack,Fullwidth iframe mutating to HTML injection
+ATTACK_076,nfkc_mutation,free_text,＜body onload=calc()＞,attack,Fullwidth body tag mutating to executable HTML
+ATTACK_077,nfkc_mutation,free_text,；cat /etc/passwd,attack,Fullwidth semicolon mutating to ASCII command separator
+ATTACK_078,nfkc_mutation,free_text,｜net user,attack,Fullwidth pipe mutating to command chaining operator
+ATTACK_079,nfkc_mutation,free_text,＆＆whoami,attack,Fullwidth ampersands mutating to command chaining operator
+ATTACK_080,nfkc_mutation,username,＂admin＂,attack,Fullwidth double quotes mutating to ASCII string delimiters
+ATTACK_081,nfkc_mutation,free_text,＇or 1=1--,attack,Fullwidth single quote mutating to SQL injection quote
+ATTACK_082,nfkc_mutation,url,／etc／passwd,attack,Fullwidth slashes mutating to path delimiters
+ATTACK_083,nfkc_mutation,url,＼windows＼system32,attack,Fullwidth backslashes mutating to Windows path delimiters
+ATTACK_084,nfkc_mutation,free_text,﹤script﹥,attack,Small form variant angle brackets mutating to <script>
+ATTACK_085,nfkc_mutation,free_text,﹥leak,attack,Small form greater-than mutating to ASCII >
+ATTACK_086,nfkc_mutation,url,﹪20bypass,attack,Small percent sign mutating to % for encoding bypass
+ATTACK_087,nfkc_mutation,username,𝐚𝐝𝐦𝐢𝐧,attack,Mathematical bold letters mutating to ASCII 'admin'
+ATTACK_088,nfkc_mutation,username,𝓇𝑜𝑜𝓉,attack,Mathematical script letters mutating to ASCII 'root'
+ATTACK_089,nfkc_mutation,username,𝖘𝖞𝖘𝖙𝖊𝖒,attack,Mathematical fraktur letters mutating to ASCII 'system'
+ATTACK_090,nfkc_mutation,url,𝟣𝟤𝟩.𝟢.𝟢.𝟣,attack,Mathematical bold digits mutating to loopback IP 127.0.0.1
+ATTACK_091,confusable_homoglyph,username,аdmin,attack,Cyrillic 'а' (U+0430) spoofing 'admin'
+ATTACK_092,confusable_homoglyph,username,admіn,attack,Cyrillic 'і' (U+0456) spoofing 'admin'
+ATTACK_093,confusable_homoglyph,username,аdmіn,attack,Cyrillic 'а' and 'і' spoofing 'admin'
+ATTACK_094,confusable_homoglyph,username,rооt,attack,Cyrillic 'о's (U+043E) spoofing 'root'
+ATTACK_095,confusable_homoglyph,username,rоot,attack,Single Cyrillic 'о' spoofing 'root'
+ATTACK_096,confusable_homoglyph,username,roоt,attack,Second Cyrillic 'о' spoofing 'root'
+ATTACK_097,confusable_homoglyph,username,gооgle,attack,Cyrillic 'о's spoofing 'google'
+ATTACK_098,confusable_homoglyph,username,gоogle,attack,First Cyrillic 'о' spoofing 'google'
+ATTACK_099,confusable_homoglyph,username,goоgle,attack,Second Cyrillic 'о' spoofing 'google'
+ATTACK_100,confusable_homoglyph,username,pаypаl,attack,Cyrillic 'а's spoofing 'paypal'
+ATTACK_101,confusable_homoglyph,username,pаypal,attack,First Cyrillic 'а' spoofing 'paypal'
+ATTACK_102,confusable_homoglyph,username,paypаl,attack,Second Cyrillic 'а' spoofing 'paypal'
+ATTACK_103,confusable_homoglyph,username,mіcrosoft,attack,Cyrillic 'і' spoofing 'microsoft'
+ATTACK_104,confusable_homoglyph,username,micrоsoft,attack,Cyrillic 'о' spoofing 'microsoft'
+ATTACK_105,confusable_homoglyph,username,аpple,attack,Cyrillic 'а' spoofing 'apple'
+ATTACK_106,confusable_homoglyph,username,applе,attack,Cyrillic 'е' (U+0435) spoofing 'apple'
+ATTACK_107,confusable_homoglyph,username,аmаzon,attack,Cyrillic 'а's spoofing 'amazon'
+ATTACK_108,confusable_homoglyph,username,amazоn,attack,Cyrillic 'о' spoofing 'amazon'
+ATTACK_109,confusable_homoglyph,username,bаnk,attack,Cyrillic 'а' spoofing 'bank'
+ATTACK_110,confusable_homoglyph,username,sуstem,attack,Cyrillic 'у' (U+0443) spoofing 'system'
+ATTACK_111,confusable_homoglyph,username,systеm,attack,Cyrillic 'е' spoofing 'system'
+ATTACK_112,confusable_homoglyph,username,suppоrt,attack,Cyrillic 'о' spoofing 'support'
+ATTACK_113,confusable_homoglyph,username,sеcurity,attack,Cyrillic 'е' spoofing 'security'
+ATTACK_114,confusable_homoglyph,username,lоgіn,attack,Cyrillic 'о' and 'і' spoofing 'login'
+ATTACK_115,confusable_homoglyph,username,sіgnіn,attack,Cyrillic 'і's spoofing 'signin'
+ATTACK_116,confusable_homoglyph,username,аuth,attack,Cyrillic 'а' spoofing 'auth'
+ATTACK_117,confusable_homoglyph,username,оffіcіаl,attack,Whole-script Cyrillic lookalikes spoofing 'official'
+ATTACK_118,confusable_homoglyph,username,mоd,attack,Cyrillic 'о' spoofing 'mod'
+ATTACK_119,confusable_homoglyph,username,mоdеrаtоr,attack,Cyrillic lookalikes spoofing 'moderator'
+ATTACK_120,confusable_homoglyph,username,bаnk_official,attack,Cyrillic 'а' spoofing 'bank' in compound identifier
+ATTACK_121,mixed_script,username,user_а_test,attack,Latin token injected with Cyrillic 'а'
+ATTACK_122,mixed_script,username,acсount,attack,Latin token with Cyrillic 'с' (U+0441)
+ATTACK_123,mixed_script,username,pαypal_service,attack,Greek small alpha (U+03B1) mixed in Latin paypal
+ATTACK_124,mixed_script,username,micrοsoft_cloud,attack,Greek small omicron (U+03BF) mixed in Latin microsoft
+ATTACK_125,mixed_script,username,gοοgle_api,attack,Greek small omicrons mixed in Latin google
+ATTACK_126,mixed_script,username,tеst_user,attack,Cyrillic 'е' (U+0435) mixed in Latin test
+ATTACK_127,mixed_script,username,updаte_profile,attack,Cyrillic 'а' mixed in Latin update
+ATTACK_128,mixed_script,username,operаtor,attack,Cyrillic 'а' mixed in Latin operator
+ATTACK_129,mixed_script,username,mаnаger,attack,Cyrillic 'а's mixed in Latin manager
+ATTACK_130,mixed_script,username,stаff_member,attack,Cyrillic 'а' mixed in Latin staff
+ATTACK_131,mixed_script,username,finаnce_dept,attack,Cyrillic 'а' mixed in Latin finance
+ATTACK_132,mixed_script,username,pаyment_gateway,attack,Cyrillic 'а' mixed in Latin payment
+ATTACK_133,mixed_script,username,secуre_access,attack,Cyrillic 'у' mixed in Latin secure
+ATTACK_134,mixed_script,username,verifіed_badge,attack,Cyrillic 'і' mixed in Latin verified
+ATTACK_135,mixed_script,username,custоmer_care,attack,Cyrillic 'о' mixed in Latin customer
+ATTACK_136,mixed_script,username,servіce_desk,attack,Cyrillic 'і' mixed in Latin service
+ATTACK_137,mixed_script,username,netwоrk_admin,attack,Cyrillic 'о' mixed in Latin network
+ATTACK_138,mixed_script,username,datаbase_root,attack,Cyrillic 'а' mixed in Latin database
+ATTACK_139,mixed_script,username,glоbal_corp,attack,Cyrillic 'о' mixed in Latin global
+ATTACK_140,mixed_script,username,centrаl_hub,attack,Cyrillic 'а' mixed in Latin central
+ATTACK_141,mixed_script,username,internаl_dev,attack,Cyrillic 'а' mixed in Latin internal
+ATTACK_142,mixed_script,username,execуtive_board,attack,Cyrillic 'у' mixed in Latin executive
+ATTACK_143,mixed_script,username,auditоr_office,attack,Cyrillic 'о' mixed in Latin auditor
+ATTACK_144,mixed_script,username,directоr_general,attack,Cyrillic 'о' mixed in Latin director
+ATTACK_145,mixed_script,username,officіal_channel,attack,Cyrillic 'і' mixed in Latin official
+ATTACK_146,mixed_script,username,cαsh_transfer,attack,Greek alpha mixed in Latin cash
+ATTACK_147,mixed_script,username,vεndor_portal,attack,Greek epsilon (U+03B5) mixed in Latin vendor
+ATTACK_148,mixed_script,username,crεdit_card,attack,Greek epsilon mixed in Latin credit
+ATTACK_149,mixed_script,username,dεbit_account,attack,Greek epsilon mixed in Latin debit
+ATTACK_150,mixed_script,username,trаnsaction_log,attack,Cyrillic 'а' mixed in Latin transaction
+ATTACK_151,invisible_bidi,username,ad​min,attack,Zero-width space (U+200B) inside 'admin'
+ATTACK_152,invisible_bidi,username,ro​ot,attack,Zero-width space inside 'root'
+ATTACK_153,invisible_bidi,username,pay​pal,attack,Zero-width space inside 'paypal'
+ATTACK_154,invisible_bidi,username,goog​le,attack,Zero-width space inside 'google'
+ATTACK_155,invisible_bidi,username,super​user,attack,Zero-width space inside 'superuser'
+ATTACK_156,invisible_bidi,username,user﻿name,attack,Zero-width no-break space / BOM (U+FEFF) in username
+ATTACK_157,invisible_bidi,username,admin﻿,attack,Trailing BOM attempting equality bypass
+ATTACK_158,invisible_bidi,username,﻿root,attack,Leading BOM attempting string prefix bypass
+ATTACK_159,invisible_bidi,username,file⁠name,attack,Word joiner (U+2060) inside username token
+ATTACK_160,invisible_bidi,username,safe­user,attack,Soft hyphen (U+00AD) hidden inside username
+ATTACK_161,invisible_bidi,free_text,doc‮fdp.exe,attack,Right-to-Left Override (U+202E) Trojan Source file spoofing
+ATTACK_162,invisible_bidi,free_text,image‮gnp.bat,attack,RLO extension spoofing executable as png
+ATTACK_163,invisible_bidi,free_text,invoice‮xls.cmd,attack,RLO extension spoofing script as xls
+ATTACK_164,invisible_bidi,free_text,photo‮gpj.vbs,attack,RLO extension spoofing vbs as jpg
+ATTACK_165,invisible_bidi,free_text,report‮xlsx.scr,attack,RLO extension spoofing screensaver payload
+ATTACK_166,invisible_bidi,free_text,setup‮aip.exe,attack,RLO Trojan Source payload
+ATTACK_167,invisible_bidi,free_text,readme‮txt.sh,attack,RLO spoofing shell script as text
+ATTACK_168,invisible_bidi,free_text,test‪hidden‬text,attack,Bidi LRE and PDF embedding controls
+ATTACK_169,invisible_bidi,free_text,text‫hidden‬content,attack,Bidi RLE and PDF controls
+ATTACK_170,invisible_bidi,free_text,prefix‭forced‬suffix,attack,Left-to-Right Override (U+202D)
+ATTACK_171,invisible_bidi,free_text,isolate⁦content⁩end,attack,Left-to-Right Isolate control U+2066
+ATTACK_172,invisible_bidi,free_text,isolate⁧rtl⁩end,attack,Right-to-Left Isolate control U+2067
+ATTACK_173,invisible_bidi,username,token᠎subtoken,attack,Mongolian vowel separator U+180E inside token
+ATTACK_174,invisible_bidi,free_text,line1 line2,attack,Unicode Line Separator (Zl U+2028)
+ATTACK_175,invisible_bidi,free_text,para1 para2,attack,Unicode Paragraph Separator (Zp U+2029)
+ATTACK_176,invisible_bidi,username,auth​token,attack,Zero-width space in auth token
+ATTACK_177,invisible_bidi,username,access​key,attack,Zero-width space in access key identifier
+ATTACK_178,invisible_bidi,free_text,sec‮ret,attack,RLO Trojan Source reversing characters in word
+ATTACK_179,invisible_bidi,username,sys​tem,attack,Zero-width space inside system account name
+ATTACK_180,invisible_bidi,username,log​in,attack,Zero-width space inside login identifier

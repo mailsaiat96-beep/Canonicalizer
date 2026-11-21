@@ -1,0 +1,181 @@
+id,category,field_type,payload,label,description
+BENIGN_001,english_ascii,username,john_doe_99,benign,Standard English lowercase username with digits
+BENIGN_002,english_ascii,username,alice.smith,benign,Standard username with period separator
+BENIGN_003,english_ascii,username,robert_developer,benign,Standard English alphanumeric username
+BENIGN_004,english_ascii,username,security_officer,benign,Plain ASCII username with underscore
+BENIGN_005,english_ascii,username,sarah_connor_2026,benign,Alphanumeric username with year suffix
+BENIGN_006,english_ascii,username,michael_brown,benign,Standard first and last name handle
+BENIGN_007,english_ascii,username,cloud_engineer_v2,benign,Descriptive technical username
+BENIGN_008,english_ascii,username,alexander_the_great,benign,Standard ASCII English username
+BENIGN_009,english_ascii,username,emily_watson_tech,benign,Corporate style employee username
+BENIGN_010,english_ascii,username,david_wilson_infra,benign,Infrastructure account identifier
+BENIGN_011,english_ascii,free_text,The quick brown fox jumps over the lazy dog,benign,Standard English pangram query
+BENIGN_012,english_ascii,free_text,Information security and data protection regulations,benign,Technical query phrase
+BENIGN_013,english_ascii,free_text,How to configure FastAPI with asynchronous middleware,benign,Programming search phrase
+BENIGN_014,english_ascii,free_text,Best practices for zero-trust input validation architectures,benign,Academic paper topic
+BENIGN_015,english_ascii,free_text,Database query optimization and index tuning guidelines,benign,Technical database search
+BENIGN_016,english_ascii,email,john.doe@company.com,benign,Standard corporate email address
+BENIGN_017,english_ascii,email,contact-us@service.org,benign,Standard support contact email
+BENIGN_018,english_ascii,email,research.student@university.edu,benign,Educational domain email address
+BENIGN_019,english_ascii,free_text,Quarterly financial report summary for Q4 2026,benign,Business search query
+BENIGN_020,english_ascii,free_text,"System performance metrics, latency and throughput",benign,System monitoring search
+BENIGN_021,hindi_devanagari,free_text,"नमस्ते भारत, आपका स्वागत है",benign,Standard Hindi greeting query
+BENIGN_022,hindi_devanagari,free_text,कंप्यूटर विज्ञान और साइबर सुरक्षा,benign,Hindi computer science and cybersecurity
+BENIGN_023,hindi_devanagari,free_text,उपयोगकर्ता प्रमाणीकरण प्रणाली,benign,Hindi user authentication system
+BENIGN_024,hindi_devanagari,free_text,भारतीय प्रौद्योगिकी संस्थान,benign,Hindi Indian Institute of Technology
+BENIGN_025,hindi_devanagari,free_text,सूचना प्रौद्योगिकी अधिनियम २०००,benign,Hindi Information Technology Act
+BENIGN_026,hindi_devanagari,free_text,डिजिटल इंडिया पहल और सेवाएं,benign,Hindi Digital India initiatives
+BENIGN_027,hindi_devanagari,free_text,नवीनतम समाचार और विश्लेषण,benign,Hindi latest news and analysis
+BENIGN_028,hindi_devanagari,free_text,मौसम का पूर्वानुमान और तापमान,benign,Hindi weather forecast query
+BENIGN_029,hindi_devanagari,free_text,भारतीय रिज़र्व बैंक दिशानिर्देश,benign,Hindi Reserve Bank of India guidelines
+BENIGN_030,hindi_devanagari,free_text,हिंदी साहित्य और कविता संग्रह,benign,Hindi literature search
+BENIGN_031,hindi_devanagari,free_text,आर्टिफिशियल इंटेलिजेंस और मशीन लर्निंग,benign,Hindi AI and Machine Learning
+BENIGN_032,hindi_devanagari,free_text,सॉफ्टवेयर विकास जीवन चक्र,benign,Hindi software development life cycle
+BENIGN_033,hindi_devanagari,free_text,नेटवर्क सुरक्षा प्रोटोकॉल,benign,Hindi network security protocols
+BENIGN_034,hindi_devanagari,free_text,ऑनलाइन बैंकिंग और वित्तीय सेवाएं,benign,Hindi online banking services
+BENIGN_035,hindi_devanagari,free_text,विश्वविद्यालय प्रवेश परीक्षा परिणाम,benign,Hindi university exam results
+BENIGN_036,hindi_devanagari,free_text,भारत सरकार की आधिकारिक वेबसाइट,benign,Hindi Government of India official website
+BENIGN_037,hindi_devanagari,free_text,सुरक्षित डेटा भंडारण समाधान,benign,Hindi secure data storage
+BENIGN_038,hindi_devanagari,free_text,क्लाउड कंप्यूटिंग के बुनियादी सिद्धांत,benign,Hindi fundamentals of cloud computing
+BENIGN_039,hindi_devanagari,free_text,राष्ट्रीय साइबर सुरक्षा रणनीति,benign,Hindi national cybersecurity strategy
+BENIGN_040,hindi_devanagari,free_text,डिजिटल हस्ताक्षर और क्रिप्टोग्राफी,benign,Hindi digital signatures and crypto
+BENIGN_041,tamil,free_text,"வணக்கம் நண்பா, எப்படி இருக்கிறீர்கள்",benign,Tamil friendly greeting phrase
+BENIGN_042,tamil,free_text,தமிழ்நாடு அரசு வேலைவாய்ப்பு தகவல்கள்,benign,Tamil Nadu govt job information
+BENIGN_043,tamil,free_text,சென்னை தொழில்நுட்ப நிறுவனம்,benign,Chennai Institute of Technology
+BENIGN_044,tamil,free_text,சைபர் பாதுகாப்பு மற்றும் தகவல் தொடர்பு,benign,Tamil cybersecurity and IT
+BENIGN_045,tamil,free_text,கணினி அறிவியல் கல்வி திட்டங்கள்,benign,Tamil computer science curriculum
+BENIGN_046,tamil,free_text,தமிழ் மொழி வரலாறு மற்றும் இலக்கியம்,benign,Tamil language history and literature
+BENIGN_047,tamil,free_text,இணையதள பாதுகாப்பு விழிப்புணர்வு,benign,Tamil website security awareness
+BENIGN_048,tamil,free_text,செயற்கை நுண்ணறிவு தொழில்நுட்பம்,benign,Tamil Artificial Intelligence technology
+BENIGN_049,tamil,free_text,வங்கி சேவைகள் மற்றும் டிஜிட்டல் பரிவர்த்தனைகள்,benign,Tamil banking services
+BENIGN_050,tamil,free_text,வானிலை முன்னறிவிப்பு மற்றும் மழை விவரங்கள்,benign,Tamil weather forecast
+BENIGN_051,tamil,free_text,மாணவர் கல்வி உதவித்தொகை விண்ணப்பம்,benign,Tamil student scholarship application
+BENIGN_052,tamil,free_text,மருத்துவமனை ஆலோசனை மற்றும் மருந்துகள்,benign,Tamil medical consultation
+BENIGN_053,tamil,free_text,போக்குவரத்து விதிமுறைகள் மற்றும் வழிகாட்டல்,benign,Tamil traffic regulations
+BENIGN_054,tamil,free_text,மின்னாளுமை திட்டங்கள் மற்றும் சேவைகள்,benign,Tamil e-governance initiatives
+BENIGN_055,tamil,free_text,மின்சார கட்டண செலுத்தும் முறை,benign,Tamil electricity bill payment
+BENIGN_056,tamil,free_text,வேளாண்மை தகவல் மையம் மற்றும் ஆலோசனைகள்,benign,Tamil agricultural info center
+BENIGN_057,tamil,free_text,தொழில்முனைவோர் வழிகாட்டுதல் திட்டங்கள்,benign,Tamil entrepreneurship guidelines
+BENIGN_058,tamil,free_text,தமிழ் திருக்குறள் உரை மற்றும் பொருள்,benign,Tamil Thirukkural commentary
+BENIGN_059,tamil,free_text,ஆன்லைன் நூலகம் மற்றும் புத்தகங்கள்,benign,Tamil online library and books
+BENIGN_060,tamil,free_text,பாதுகாப்பான மென்பொருள் வடிவமைப்பு,benign,Tamil secure software design
+BENIGN_061,kannada,free_text,"ನಮಸ್ಕಾರ, ನೀವು ಹೇಗಿದ್ದೀರಿ",benign,Kannada greeting inquiry
+BENIGN_062,kannada,free_text,ಕರ್ನಾಟಕ ಸರ್ಕಾರ ಅಧಿಕೃತ ಮಾಹಿತಿ,benign,Government of Karnataka official information
+BENIGN_063,kannada,free_text,ಬೆಂಗಳೂರು ತಂತ್ರಜ್ಞಾನ ನಗರಿ,benign,Bangalore technology city search
+BENIGN_064,kannada,free_text,ಕಂಪ್ಯೂಟರ್ ವಿಜ್ಞಾನ ಮತ್ತು ಇಂಜಿನಿಯರಿಂಗ್,benign,Kannada computer science engineering
+BENIGN_065,kannada,free_text,ಸೈಬರ್ ಭದ್ರತೆ ಮತ್ತು ಗೌಪ್ಯತೆ ನಿಯಮಗಳು,benign,Kannada cybersecurity rules
+BENIGN_066,kannada,free_text,ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು,benign,Kannada Sahitya Parishat
+BENIGN_067,kannada,free_text,ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ನೀತಿ,benign,Kannada Information Technology policy
+BENIGN_068,kannada,free_text,ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮತ್ತು ರೊಬೊಟಿಕ್ಸ್,benign,Kannada AI and robotics
+BENIGN_069,kannada,free_text,ಡಿಜಿಟಲ್ ಪಾವತಿ ವ್ಯವಸ್ಥೆಗಳು,benign,Kannada digital payments
+BENIGN_070,kannada,free_text,ವಿಶ್ವವಿದ್ಯಾಲಯ ಪರೀಕ್ಷಾ ವೇಳಾಪಟ್ಟಿ,benign,Kannada university exam timetable
+BENIGN_071,kannada,free_text,ಕೃಷಿ ಮಾಹಿತಿ ಮತ್ತು ಮಾರುಕಟ್ಟೆ ದರಗಳು,benign,Kannada agriculture market prices
+BENIGN_072,kannada,free_text,ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ ವರದಿ,benign,Kannada weather forecast report
+BENIGN_073,kannada,free_text,ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆ ಮತ್ತು ಮೆಟ್ರೋ ಮಾರ್ಗಗಳು,benign,Kannada public transport routes
+BENIGN_074,kannada,free_text,ಆರೋಗ್ಯ ವಿಮೆ ಯೋಜನೆಗಳು,benign,Kannada health insurance schemes
+BENIGN_075,kannada,free_text,ವಿದ್ಯಾರ್ಥಿ ವೇತನ ಅರ್ಜಿ ವಿಧಾನ,benign,Kannada scholarship application
+BENIGN_076,kannada,free_text,ನ್ಯಾಯಾಂಗ ಸೇವೆಗಳು ಮತ್ತು ಕಾನೂನು ಮಾಹಿತಿ,benign,Kannada legal information
+BENIGN_077,kannada,free_text,ವಿದ್ಯುತ್ ಸರಬರಾಜು ನಿಯಂತ್ರಣ ಮಂಡಳಿ,benign,Kannada electricity regulatory board
+BENIGN_078,kannada,free_text,ಪರಿಸರ ಸಂರಕ್ಷಣೆ ಮತ್ತು ಅರಣ್ಯ ಅಭಿವೃದ್ಧಿ,benign,Kannada environmental protection
+BENIGN_079,kannada,free_text,ಆನ್‌ಲೈನ್ ಶಿಕ್ಷಣ ಮತ್ತು ತರಬೇತಿ ಕೇಂದ್ರಗಳು,benign,Kannada online education
+BENIGN_080,kannada,free_text,ಸುರಕ್ಷಿತ ಜಾಲತಾಣ ವಿನ್ಯಾಸ ತತ್ವಗಳು,benign,Kannada secure web design principles
+BENIGN_081,arabic,free_text,مرحبا بكم في بوابة الخدمات الرقمية,benign,Arabic welcome to digital services
+BENIGN_082,arabic,free_text,الأمن السيبراني وحماية البيانات الحساسة,benign,Arabic cybersecurity and sensitive data
+BENIGN_083,arabic,free_text,هندسة البرمجيات وتطوير النظم السحابية,benign,Arabic software engineering and cloud systems
+BENIGN_084,arabic,free_text,الذكاء الاصطناعي وتعلم الآلة الحديث,benign,Arabic AI and machine learning
+BENIGN_085,arabic,free_text,الخدمات المصرفية الإلكترونية عبر الإنترنت,benign,Arabic online banking services
+BENIGN_086,arabic,free_text,وزارة الاتصالات وتقنية المعلومات,benign,Arabic Ministry of Communications and IT
+BENIGN_087,arabic,free_text,تشفير المعلومات وبروتوكولات الشبكات,benign,Arabic information cryptography
+BENIGN_088,arabic,free_text,إدارة قواعد البيانات الضخمة ونظم التحليل,benign,Arabic big data management
+BENIGN_089,arabic,free_text,التعليم الجامعي والبحث العلمي المتقدم,benign,Arabic higher education and research
+BENIGN_090,arabic,free_text,أخبار الاقتصاد وأسواق المال العالمية,benign,Arabic financial news
+BENIGN_091,arabic,free_text,التجارة الإلكترونية وحلول الدفع الآمن,benign,Arabic e-commerce and secure payment
+BENIGN_092,arabic,free_text,نظم التشغيل المفتوحة المصدر والبرمجة,benign,Arabic open-source operating systems
+BENIGN_093,arabic,free_text,حماية المستهلك والمعاملات التجارية,benign,Arabic consumer protection
+BENIGN_094,arabic,free_text,الرعاية الصحية والخدمات الطبية الشاملة,benign,Arabic healthcare and medical services
+BENIGN_095,arabic,free_text,تطوير تطبيقات الهواتف الذكية والأجهزة اللوحية,benign,Arabic mobile app development
+BENIGN_096,arabic,free_text,المدن الذكية والبنية التحتية المتطورة,benign,Arabic smart cities and infrastructure
+BENIGN_097,arabic,free_text,الاستشارات القانونية وحقوق الملكية الفكرية,benign,Arabic legal consultancy
+BENIGN_098,arabic,free_text,التحول الرقمي في المؤسسات الحكومية,benign,Arabic digital transformation in gov
+BENIGN_099,arabic,free_text,مؤتمر التقنية والابتكار السنوي,benign,Arabic annual tech and innovation conference
+BENIGN_100,arabic,free_text,معايير الجودة والأمان في تطوير البرمجيات,benign,Arabic software quality standards
+BENIGN_101,chinese,free_text,网络安全与数据隐私保护技术研究,benign,Chinese cybersecurity and privacy research
+BENIGN_102,chinese,free_text,人工智能与深度学习在自然语言处理中的应用,benign,Chinese AI and deep learning in NLP
+BENIGN_103,chinese,free_text,云计算基础设施与微服务架构设计,benign,Chinese cloud infrastructure and microservices
+BENIGN_104,chinese,free_text,软件工程与敏捷开发最佳实践指南,benign,Chinese software engineering and agile practices
+BENIGN_105,chinese,free_text,电子商务平台与分布式交易系统,benign,Chinese e-commerce and distributed transactions
+BENIGN_106,chinese,free_text,大数据分析与实时数据流处理引擎,benign,Chinese big data analysis and streaming
+BENIGN_107,chinese,free_text,现代密码学与公钥基础设施体系,benign,Chinese modern cryptography and PKI
+BENIGN_108,chinese,free_text,高校研究生招生与学术科研项目,benign,Chinese graduate admissions and academic research
+BENIGN_109,chinese,free_text,移动应用程序设计与用户体验优化,benign,Chinese mobile app design and UX
+BENIGN_110,chinese,free_text,企业数字化转型与智能制造战略,benign,Chinese corporate digital transformation
+BENIGN_111,chinese,free_text,开源软件社区治理与技术创新生态,benign,Chinese open source community governance
+BENIGN_112,chinese,free_text,物联网边缘计算与智能传感器网络,benign,Chinese IoT edge computing
+BENIGN_113,chinese,free_text,操作系统内核安全与漏洞挖掘技术,benign,Chinese OS kernel security and vuln research
+BENIGN_114,chinese,free_text,金融科技与区块链分布式账本应用,benign,Chinese FinTech and blockchain ledger
+BENIGN_115,chinese,free_text,全球气象变化监测与科学预测模型,benign,Chinese meteorological monitoring
+BENIGN_116,chinese,free_text,国际贸易规则与跨国物流供应链管理,benign,Chinese international trade and supply chain
+BENIGN_117,chinese,free_text,智慧城市综合治理与数字化公共服务,benign,Chinese smart city public services
+BENIGN_118,chinese,free_text,现代生物医学工程与健康大数据平台,benign,Chinese biomedical engineering and health data
+BENIGN_119,chinese,free_text,可信计算与零信任网络访问控制架构,benign,Chinese trusted computing and zero trust
+BENIGN_120,chinese,free_text,高并发分布式缓存系统设计与实现,benign,Chinese high concurrency distributed cache
+BENIGN_121,accented_european,free_text,Renée Dupont,benign,French name with acute accent
+BENIGN_122,accented_european,free_text,François Hollande,benign,French name with cedilla
+BENIGN_123,accented_european,free_text,Jürgen Müller,benign,German name with umlauts ü
+BENIGN_124,accented_european,free_text,Götz von Berlichingen,benign,German name with umlaut ö
+BENIGN_125,accented_european,free_text,José María García,benign,Spanish name with acute accents
+BENIGN_126,accented_european,free_text,Iñigo Montoya,benign,Spanish name with eñe ñ
+BENIGN_127,accented_european,free_text,Åke Lindström,benign,Swedish name with ring over A and umlaut
+BENIGN_128,accented_european,free_text,Stellan Skarsgård,benign,Swedish name with å
+BENIGN_129,accented_european,free_text,Søren Kierkegaard,benign,Danish name with stroke o ø
+BENIGN_130,accented_european,free_text,Mārtiņš Kazāks,benign,Latvian name with macrons
+BENIGN_131,accented_european,free_text,Lech Wałęsa,benign,Polish name with stroke l ł and ogonek ę
+BENIGN_132,accented_european,free_text,Stanisław Lem,benign,Polish name with stroke l
+BENIGN_133,accented_european,free_text,Václav Havel,benign,Czech name with acute accent
+BENIGN_134,accented_european,free_text,Antonín Dvořák,benign,Czech name with caron ř and acute á
+BENIGN_135,accented_european,free_text,Zoltán Kodály,benign,Hungarian name with acute accents
+BENIGN_136,accented_european,free_text,João Gilberto,benign,Portuguese name with tilde ã
+BENIGN_137,accented_european,free_text,Gonçalo Ramos,benign,Portuguese name with cedilla ç
+BENIGN_138,accented_european,free_text,Luís de Camões,benign,Portuguese name with acute and tilde
+BENIGN_139,accented_european,free_text,Käthe Kollwitz,benign,German name with umlaut ä
+BENIGN_140,accented_european,free_text,Chloë Sevigny,benign,Name with diaeresis ë
+BENIGN_141,emoji,free_text,Hello world! 👋 Nice to meet you 😊,benign,English greeting with waving hand and smile
+BENIGN_142,emoji,free_text,Great job on the project release! 🚀🎉,benign,Celebratory comment with rocket and party popper
+BENIGN_143,emoji,free_text,Please review the attached documents 📄🔍,benign,Work comment with document and magnifying glass
+BENIGN_144,emoji,free_text,Cybersecurity awareness training 🔒🛡️,benign,Security announcement with lock and shield
+BENIGN_145,emoji,free_text,Server deployment completed successfully 💻⚡,benign,DevOps notification with laptop and lightning
+BENIGN_146,emoji,free_text,Bug report: unexpected null pointer exception 🐛⚠️,benign,Bug ticket description with bug and warning
+BENIGN_147,emoji,free_text,Coffee break time! ☕🥐,benign,Casual chat with coffee and croissant
+BENIGN_148,emoji,free_text,Database backup finished without errors 💾✅,benign,Storage message with disk and check mark
+BENIGN_149,emoji,free_text,Network latency reduced by 40% 📈✨,benign,Performance update with chart and sparkles
+BENIGN_150,emoji,free_text,Meeting rescheduled to 3 PM 🕒📅,benign,Calendar update with clock and calendar
+BENIGN_151,emoji,free_text,Welcome to our community! 🌟🤝,benign,Community welcome with star and handshake
+BENIGN_152,emoji,free_text,Search results for machine learning 🤖📚,benign,Search query with robot and books
+BENIGN_153,emoji,free_text,Target reached for this quarter 🎯🏆,benign,Goal achievement with target and trophy
+BENIGN_154,emoji,free_text,Music playlist for focused coding 🎧🎵,benign,Productivity query with headphones and note
+BENIGN_155,emoji,free_text,Weather update: sunny and warm ☀️🌴,benign,Weather status with sun and palm tree
+BENIGN_156,emoji,free_text,Security audit findings: all clear 🟢👍,benign,Audit status with green circle and thumbs up
+BENIGN_157,emoji,free_text,System maintenance scheduled for midnight 🌙🛠️,benign,Maintenance notice with moon and wrench
+BENIGN_158,emoji,free_text,Fast response time achieved ⏱️🚀,benign,Metric update with stopwatch and rocket
+BENIGN_159,emoji,free_text,New feature announcement 📢💡,benign,Product update with loudspeaker and bulb
+BENIGN_160,emoji,free_text,Thank you for your support! ❤️🙏,benign,Appreciation message with heart and folded hands
+BENIGN_161,legitimate_url,url,https://example.com/api/v1/users,benign,Standard HTTPS API endpoint URL
+BENIGN_162,legitimate_url,url,https://github.com/torvalds/linux,benign,GitHub repository public URL
+BENIGN_163,legitimate_url,url,https://developer.mozilla.org/en-US/docs/Web,benign,MDN Web documentation URL
+BENIGN_164,legitimate_url,url,https://en.wikipedia.org/wiki/Computer_security,benign,Wikipedia article URL
+BENIGN_165,legitimate_url,url,https://fastapi.tiangolo.com/tutorial/first-steps/,benign,FastAPI official tutorial URL
+BENIGN_166,legitimate_url,url,https://www.w3.org/TR/charmod-norm/,benign,W3C Unicode normalization standard URL
+BENIGN_167,legitimate_url,url,https://unicode.org/reports/tr39/,benign,Unicode UTS #39 technical report URL
+BENIGN_168,legitimate_url,url,https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-42574,benign,MITRE CVE details URL with query params
+BENIGN_169,legitimate_url,url,https://pypi.org/project/fastapi/#description,benign,PyPI package page with anchor fragment
+BENIGN_170,legitimate_url,url,https://news.ycombinator.com/item?id=12345678,benign,Hacker News discussion URL with query id
+BENIGN_171,legitimate_url,url,https://stackoverflow.com/questions/tagged/python,benign,Stack Overflow tag search URL
+BENIGN_172,legitimate_url,url,https://arxiv.org/abs/2111.00123,benign,ArXiv scientific preprint URL
+BENIGN_173,legitimate_url,url,https://docs.python.org/3/library/unicodedata.html,benign,Python standard library documentation URL
+BENIGN_174,legitimate_url,url,https://www.google.com/search?q=cybersecurity+defense,benign,Google search URL with clean query
+BENIGN_175,legitimate_url,url,https://aws.amazon.com/security/,benign,AWS security services portal URL
+BENIGN_176,legitimate_url,url,https://azure.microsoft.com/en-us/solutions/,benign,Microsoft Azure solutions directory URL
+BENIGN_177,legitimate_url,url,https://cloud.google.com/armor/docs,benign,Google Cloud Armor WAF documentation URL
+BENIGN_178,legitimate_url,url,https://owasp.org/www-project-top-ten/,benign,OWASP Top Ten vulnerability project URL
+BENIGN_179,legitimate_url,url,https://www.nist.gov/cyberframework,benign,NIST Cybersecurity Framework resource URL
+BENIGN_180,legitimate_url,url,https://ietf.org/rfc/rfc3629.txt,benign,IETF RFC 3629 UTF-8 specification URL

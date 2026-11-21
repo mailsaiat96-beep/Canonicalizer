@@ -1,0 +1,2 @@
+Total Attacks,Total Benign,Guard True Positives,Guard False Positives,Guard Detection Rate (TPR %),Guard False Positive Rate (FPR %),Guard Precision (%),Guard F1-Score (%),Naive Baseline Detection Rate (TPR %),Naive Baseline FPR (%)
+180,180,180,0,100.0,0.0,100.0,100.0,10.56,2.78

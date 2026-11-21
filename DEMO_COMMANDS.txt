@@ -1,0 +1,76 @@
+CANONICALIZER - TERMINAL DEMO COMMANDS (POWERSHELL & CMD)
+==========================================================
+
+NOTE ON POWERSHELL:
+In Windows PowerShell, plain 'curl' is an alias for Invoke-WebRequest.
+Using 'curl.exe' instead bypasses this alias and executes the real curl
+binary with zero errors and no script execution warnings.
+
+==========================================================
+TERMINAL 1: START THE SERVER (leave it running)
+==========================================================
+
+cd D:\Canonicalizer
+uvicorn demo_app.main:app --host 127.0.0.1 --port 8001 --reload
+
+
+==========================================================
+TERMINAL 2: ATTACKS AND VALIDATION
+==========================================================
+
+1. Health & Status Check:
+curl.exe "http://127.0.0.1:8001/status"
+
+2. Homoglyph Attack (Cyrillic 'a' in 'admin') - Expect HTTP 400 Blocked:
+curl.exe -X POST "http://127.0.0.1:8001/register" -H "Content-Type: application/json" -d '{\"username\": \"\u0430dmin\", \"email\": \"attacker@darkweb.io\"}'
+
+3. Legitimate Registration (alice_smith) - Expect HTTP 201 Allowed:
+curl.exe -X POST "http://127.0.0.1:8001/register" -H "Content-Type: application/json" -d '{\"username\": \"alice_smith\", \"email\": \"alice@corp.com\"}'
+
+4. Hindi Search (Legitimate Multilingual Input) - Expect HTTP 200 Allowed:
+curl.exe "http://127.0.0.1:8001/search?q=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87"
+
+5. Trojan Source Bidi Override (CVE-2021-42574) - Expect HTTP 400 Blocked:
+curl.exe "http://127.0.0.1:8001/search?q=invoice%E2%80%AEfdp.exe"
+
+6. Double URL-Encoding Bypass (%252F) - Expect HTTP 400 Blocked:
+curl.exe "http://127.0.0.1:8001/redirect?target_url=https://target.corp/%252Fadmin"
+
+7. Overlong UTF-8 Attack (RFC 3629 %C0%AF) - Expect HTTP 400 Blocked:
+curl.exe "http://127.0.0.1:8001/redirect?target_url=https://target.corp/..%C0%AFetc/passwd"
+
+
+==========================================================
+GUARD ON vs. GUARD OFF (LIVE BYPASS DEMO)
+==========================================================
+
+8. Turn Guard OFF (Bypass Mode):
+curl.exe -X POST "http://127.0.0.1:8001/toggle-guard"
+
+9. Re-run Cyrillic Attack - Expect HTTP 201 (Spoofed account created!):
+curl.exe -X POST "http://127.0.0.1:8001/register" -H "Content-Type: application/json" -d '{\"username\": \"\u0430dmin\", \"email\": \"attacker@darkweb.io\"}'
+
+10. Turn Guard Back ON:
+curl.exe -X POST "http://127.0.0.1:8001/toggle-guard"
+
+11. Re-run Cyrillic Attack - Expect HTTP 400 (Blocked again!):
+curl.exe -X POST "http://127.0.0.1:8001/register" -H "Content-Type: application/json" -d '{\"username\": \"\u0430dmin\", \"email\": \"attacker@darkweb.io\"}'
+
+
+==========================================================
+AUTOMATED TESTS AND EMPIRICAL BENCHMARKS
+==========================================================
+
+12. Run All 56 Unit Tests:
+python -m pytest tests/ -v
+
+13. Run Full Evaluation Benchmark (360 Samples):
+python eval/run_eval.py
+
+
+==========================================================
+TIPS
+==========================================================
+- If you prefer typing 'curl' without '.exe', run this once in PowerShell:
+  Remove-Item Alias:curl
+- In Command Prompt (cmd.exe), 'curl' works as written without any changes.
